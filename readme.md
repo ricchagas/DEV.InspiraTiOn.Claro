@@ -14,7 +14,7 @@
     - Host: localhost
     - Port: 5432
     - User: postgres
-    - Password: password
+    - Password: postgres
 
 
 ## Configuração do Claude 
@@ -82,3 +82,4 @@ Todas as questões que vou fazer a partir de agora são de negócio; use o MCP D
 
 # ⚠️ Importante ⚠️: 
  - Contexto é tudo: sempre coloque o máximo de informações que você puder, isso vai ajudar a fornecer respostas mais precisas e relevantes
+ - Caso encontre erros, explique o que estava fazendo, copie e cole em outro chat e pergunte como resolver o problema, LLMs são boas nisso. 
