@@ -1,0 +1,19 @@
+version: '2'
+services:
+  db:
+    build: ./
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - '5432:5432'
+  dbhub:
+    image: bytebase/dbhub
+    ports:
+      - '8080:8080'
+    environment:
+      TRANSPORT: http
+      PORT: 8080
+      DSN: "postgres://postgres:postgres@db:5432/Adventureworks?sslmode=disable"
+
+ 
