@@ -11,10 +11,10 @@
  - Execute o comando: docker compose up -d
 
  Isso subirá o banco de dados com os dados do Adventureworks versão PostgreSQL. As credenciais são:
-    - Host: localhost
-    - Port: 5432
-    - User: postgres
-    - Password: postgres
+- Host: _localhost_ ou _host.docker.internal_ (dependendo da sua configuração de Docker)
+- Port: _5432_
+- User: _postgres_
+- Password: _postgres_
 
 
 ## Configuração do Claude 
@@ -56,10 +56,6 @@ Todas as questões que vou fazer a partir de agora são de negócio; use o MCP D
 
 - Liste os 10 produtos mais vendidos
 - Crie um dashboard interativo de mapa com as vendas por regiões 
-
-
-
-
 
 # Usando Copilot para análise de dados
  - Abra o Copilot 
